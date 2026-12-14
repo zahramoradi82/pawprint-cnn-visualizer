@@ -1,0 +1,9 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+.training/
+.pytest_cache/
+.env
+data/
+/cats and dogs/
+/cats_dogs.keras

@@ -1,0 +1,16 @@
+{
+  "validation": {
+    "images": 300,
+    "head_correct": 298,
+    "accepted": 287,
+    "correct": 286,
+    "unknown": 13
+  },
+  "test": {
+    "images": 300,
+    "head_correct": 295,
+    "accepted": 282,
+    "correct": 280,
+    "unknown": 18
+  }
+}
